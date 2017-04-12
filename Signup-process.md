@@ -22,3 +22,35 @@ OR
 * Once manually approved by HSF member, then a payment mandate will be created (via gocardless)
 * Once payment is received, the membership status will be updated - both of the individual and of their space (if applicable)
 
+
+Here's one of the possible user journeys illustrated using https://www.websequencediagrams.com/
+
+>
+title Sign-up for existing space, no existing representatives
+Joe->Web: goes to /sign-up
+Web->Joe: Serves sign-up form inc. email, password, space (optional)
+Joe->Web: Enters details, selects an existing space
+note right of Web: Creates new user account for Joe
+Web->Spacecontact: Emails notification of new user associating with the space
+Web->Joe: Serves membership selection form (individial OR space)
+Joe->Web: Picks "Apply to become a Member Space"
+Web->Joe: Serves Member Space form
+Joe->Web: Fills in form
+note right of Web: Marks Joe as having started application process
+Web->Joe: Directs Joe to gocardless DD mandate 
+Joe->Gocardless: Requests mandate form
+Gocardless->Joe: Serves mandate form
+Joe->Gocardless: Completes form
+Gocardless->Joe: Redirects back to sign-up completion
+note right of Web: Marks Joe as having completed mandate
+Joe->Web: Requests sign-up completion
+Web->Joe: Serves sign-up completion, noting Joe will need to wait for manual review/approval
+Web->Admin: Notifies of membership application
+Admin->Web: Authorises Joe's application
+note right of Web: Marks Joe as application approved
+Web->Joe: Notifies of successful application by email
+Web->Gocardless: Triggers payment collection
+Gocardless->Web: Notifies of successful payment
+note right of Web: Marks Joe as valid member and a Representative
+Web->Joe: Notifies Joe of active member status
+

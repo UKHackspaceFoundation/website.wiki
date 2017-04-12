@@ -3,7 +3,7 @@ Things the website...
 
 ## Must Do
 
-* Allow organisation and individual members to join - including payment handling/tacking
+* Allow organisation and individual members to join - including payment handling/tacking via gocardless
 * Reporting of ad-hoc and/or end of year income from membership payments
 * Manage master list of spaces (including member spaces as a subset)
 * Admin: user management

@@ -12,15 +12,26 @@ OR
 
 # Option 2
 
-* A user goes to the site and registers, which includes selecting a space they are associated with (if relevant).  
-* If we have existing Representatives for the space, they will be notified of the registration.  Otherwise, if we have a contact email for the space, then the system will send them a curtesy email noting the registration with a way to flag if they disagree (perhaps just an email to the HSF)
-* If the user stops at this point, they can do profile things like their name, password.  They can also maintain the info for their space and perhaps participate in surveys.
-* Once the user is registered, they have two further options:
+A user, Joe, goes to the site to register - in this scenario, he has just heard the Foundation is accepting membership applications and wants to get his hackspace (UltraHack) setup as a Member Space.
+
+* The registration form asks for email, password and which hackspace he frequents - presented as a list of known hackspaces (this list is based on the same database used for the homepage map, not all of the spaces listed will be members of the Foundation).  Selecting a space is optional, as individual members do not need to be associated with a space.
+* Joe fills the form in, and in this example, selects his hackspace (Ultrahack) from the list:
+    * If there were existing Representatives for the space, they would be notified of Joe's registration, but in this case, Joe is first member of Ultrahack to register.
+    * However, the profile for Ultrahack has a contact email address, so the system sends that address a curtesy email noting Joe's registration with a reply address for anyone at Ultrahack that disagrees with Joe's registration
+    * Joe could stop at this point, and just update the profile info for Ultrahack (and perhaps participate in surveys later on), but Joe wants his space to be a Member Space, so presses on...
+* Now Joe is registered, he has two further options:
     * Apply to become an individual member - fill in the form, add payment info and then wait for manual approval
-    * If the space they are associated with IS NOT already a Member Space, they can Apply for their space to become a Member Space - fill in form, add payment info, wait for manual approval.  This will cause their status to raised to Representative.
-    * If the space they are associated with IS a Member Space, but has less than 2 representatives, they can apply to be an additional representative - this also triggers a manual approval step, but routed to the existing representative to approve
-* Once manually approved by HSF member, then a payment mandate will be created (via gocardless)
-* Once payment is received, the membership status will be updated - both of the individual and of their space (if applicable)
+    * Apply for Ultrahack to become a Member Space    
+* Joe selects "Apply to be a Member Space" and fills in the associated form, goes through the Direct Debit mandate process (via Gocardless) and is finally told his application will now be reviewed by an Admin.  Happy with his work, Joe goes off to make tea.
+* In the meantime, an Admin picks up Joe's application, reads the form submission, googles Ultrahack and decides it looks like a top notch hackspace and after a biscuit, approves Joe's application.
+* As a result, the Gocardless API is tickled into sending a payment request to Joe for the membership fee.
+* Joe's account is also marked as Approved, and his account type is set to Representative.  To keep Joe updated on progress, he's emailed to let him know he's been Approved and payment is being requested.
+* A few days later, payment is received and the Gocardless webhook is triggered, causing Joe's account to updated and both his and Ultrahack's status to be set to Valid Members!
+* Joe is sent a celebratory email, which causes much joy and drinking
+
+Other scenarios:
+* If Ultrahack had already been a Member Space, but had less than 2 Representatives associated, then Joe could have applied to be an additional representative - this would also triggers a manual approval step, but routed to the existing Ultrahack Representative to approve
+* If Ultrahack had already been a Member Space with 2 Representatives, Joe would only have been presented with the option to become an Individual Member.
 
 
 Here's one of the possible user journeys illustrated using https://www.websequencediagrams.com/

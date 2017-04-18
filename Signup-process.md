@@ -10,18 +10,17 @@ OR
 * Someone can sign up them selves and apply to administer a space, which the space can then approve
 
 
-# Option 2
+# Option 2 - "Joe's Story"
 
 A user, Joe, goes to the site to register - in this scenario, he has just heard the Foundation is accepting membership applications and wants to get his hackspace (UltraHack) setup as a Member Space.
 
-* The registration form asks for email, password and which hackspace he frequents - presented as a list of known hackspaces (this list is based on the same database used for the homepage map, not all of the spaces listed will be members of the Foundation).  Selecting a space is optional, as individual members do not need to be associated with a space.
-* Joe fills the form in, and in this example, selects his hackspace (Ultrahack) from the list:
-    * If there were existing Representatives for the space, they would be notified of Joe's registration, but in this case, Joe is first member of Ultrahack to register.
-    * However, the profile for Ultrahack has a contact email address, so the system sends that address a curtesy email noting Joe's registration with a reply address for anyone at Ultrahack that disagrees with Joe's registration
-    * Joe could stop at this point, and just update the profile info for Ultrahack (and perhaps participate in surveys later on), but Joe wants his space to be a Member Space, so presses on...
-* Now Joe is registered, he has two further options:
-    * Apply to become an individual member - fill in the form, add payment info and then wait for manual approval
-    * Apply for Ultrahack to become a Member Space    
+* The registration form asks for email, password and which hackspace he frequents - presented as a list of known hackspaces (this list is based on the same database used for the homepage map, not all of the spaces listed will be members of the Foundation).  Selecting a space is optional, as individual members do not need to be associated with a space.  Joe selects his hackspace (Ultrahack) from the list.
+* Upon completing the form, Joe is emailed a verification link, which also allows him to set his password once he clicks on it
+* Once Joe's account is verified, his association to Ultrahack also needs to be verified:
+    * If there were existing Representatives for the space, they would be requested to approve Joe's association with Ultrahack, but in this case, Joe is first member of Ultrahack to register, so the approval request goes to a site admin
+    * In addition, the profile for Ultrahack has a contact email address, so the system sends that address a curtesy email noting Joe's registration with a reply address for anyone at Ultrahack that wants to contend it
+* Once Joe has verified his account he can update his own profile info, apply for individual membership and/or view the details for Ultrahack, but can't do anything else for Ultrahack until his association with it is approved.  When that approval is received - Joe is notified by email
+* Now Joe's association is approved, he has the ability to update the profile info for Ultrahack (e.g. add missing info), and/or Apply for Ultrahack to become a Member Space    
 * Joe selects "Apply to be a Member Space" and fills in the associated form, goes through the Direct Debit mandate process (via Gocardless) and is finally told his application will now be reviewed by an Admin.  Happy with his work, Joe goes off to make tea.
 * In the meantime, an Admin picks up Joe's application, reads the form submission, googles Ultrahack and decides it looks like a top notch hackspace and after a biscuit, approves Joe's application.
 * As a result, the Gocardless API is tickled into sending a payment request to Joe for the membership fee.

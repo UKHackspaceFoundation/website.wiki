@@ -5,6 +5,7 @@ Summary of what was agreed on 20th April ref how to approach Gocardless implemen
     * Include an ask of whether they want to amend their subscription payment (e.g. if space has grown, feeling generous)
     * Offer super simple one-click renewal button - that then triggers the payment request
 * Provide a account/payment summary page where users can check their payment history, amend details, etc
+* Un-matched or unusual payments should be neatly summarised for admins to review - possibly notified as well (e.g. email, telegram)
 
 ## technical thoughts:
 

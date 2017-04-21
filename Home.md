@@ -1,6 +1,8 @@
 
 Things the website...
 
+** Note: These have all been transcribed to github issues - keeping this summary as it indicates priority order **
+
 ## Must Do
 
 * Allow organisation and individual members to join - including payment handling/tacking via gocardless
